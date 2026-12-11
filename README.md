@@ -21,6 +21,20 @@ An academic programming project focused on implementing the Othello (Reversi) bo
 ## Language
 
 The source code includes German comments.
+## My Contributions
+
+- Implementation of board boundary checks
+- Move validation in all eight directions
+- Move execution and opponent disc flipping
+- Calculation of available legal moves
+- Game loop and player turn management
+- Game mode configuration
+- Implementation and integration of unit tests
+- Doxygen documentation
+
+## Academic Context
+
+This project was completed as part of the Praktikum Informatik 1 course at RWTH Aachen University. The initial codebase, computer opponent algorithm, and test datasets were provided by the course.
 
 ## Author
 
